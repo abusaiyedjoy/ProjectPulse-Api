@@ -1,0 +1,1 @@
+// Employee check-in schema
