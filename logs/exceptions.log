@@ -1,0 +1,124 @@
+[2025-12-23 20:01:53] ERROR: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/middlewares/logger.middleware.ts[0m:[93m35[0m:[93m19[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m35[0m       userId: req.user?.userId || 'anonymous',
+[7m  [0m [91m                  ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m73[0m:[93m17[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m73[0m     userId: req.user?.userId,
+[7m  [0m [91m                ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m106[0m:[93m23[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m106[0m           userId: req.user?.userId,
+[7m   [0m [91m                      ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m161[0m:[93m19[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m161[0m       userId: req.user?.userId,
+[7m   [0m [91m                  ~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/middlewares/logger.middleware.ts[0m:[93m35[0m:[93m19[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m35[0m       userId: req.user?.userId || 'anonymous',
+[7m  [0m [91m                  ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m73[0m:[93m17[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m73[0m     userId: req.user?.userId,
+[7m  [0m [91m                ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m106[0m:[93m23[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m106[0m           userId: req.user?.userId,
+[7m   [0m [91m                      ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m161[0m:[93m19[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m161[0m       userId: req.user?.userId,
+[7m   [0m [91m                  ~~~~[0m
+
+    at createTSError (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1895:10
+    at Object.require.extensions.<computed> [as .ts] (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/middlewares/logger.middleware.ts[0m:[93m35[0m:[93m19[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m35[0m       userId: req.user?.userId || 'anonymous',
+[7m  [0m [91m                  ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m73[0m:[93m17[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m73[0m     userId: req.user?.userId,
+[7m  [0m [91m                ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m106[0m:[93m23[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m106[0m           userId: req.user?.userId,
+[7m   [0m [91m                      ~~~~[0m
+[96msrc/middlewares/logger.middleware.ts[0m:[93m161[0m:[93m19[0m - [91merror[0m[90m TS2339: [0mProperty 'user' does not exist on type 'Request<ParamsDictionary, any, any, ParsedQs, Record<string, any>>'.
+
+[7m161[0m       userId: req.user?.userId,
+[7m   [0m [91m                  ~~~~[0m
+
+    at createTSError (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1895:10
+    at Object.require.extensions.<computed> [as .ts] (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+[2025-12-30 20:51:00] ERROR: uncaughtException: ⨯ Unable to compile TypeScript:
+[96msrc/models/User.model.ts[0m:[93m89[0m:[93m16[0m - [91merror[0m[90m TS2790: [0mThe operand of a 'delete' operator must be optional.
+
+[7m89[0m         delete ret.password;
+[7m  [0m [91m               ~~~~~~~~~~~~[0m
+[96msrc/models/User.model.ts[0m:[93m90[0m:[93m16[0m - [91merror[0m[90m TS2790: [0mThe operand of a 'delete' operator must be optional.
+
+[7m90[0m         delete ret.__v;
+[7m  [0m [91m               ~~~~~~~[0m
+
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/models/User.model.ts[0m:[93m89[0m:[93m16[0m - [91merror[0m[90m TS2790: [0mThe operand of a 'delete' operator must be optional.
+
+[7m89[0m         delete ret.password;
+[7m  [0m [91m               ~~~~~~~~~~~~[0m
+[96msrc/models/User.model.ts[0m:[93m90[0m:[93m16[0m - [91merror[0m[90m TS2790: [0mThe operand of a 'delete' operator must be optional.
+
+[7m90[0m         delete ret.__v;
+[7m  [0m [91m               ~~~~~~~[0m
+
+    at createTSError (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1895:10
+    at Object.require.extensions.<computed> [as .ts] (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+TSError: ⨯ Unable to compile TypeScript:
+[96msrc/models/User.model.ts[0m:[93m89[0m:[93m16[0m - [91merror[0m[90m TS2790: [0mThe operand of a 'delete' operator must be optional.
+
+[7m89[0m         delete ret.password;
+[7m  [0m [91m               ~~~~~~~~~~~~[0m
+[96msrc/models/User.model.ts[0m:[93m90[0m:[93m16[0m - [91merror[0m[90m TS2790: [0mThe operand of a 'delete' operator must be optional.
+
+[7m90[0m         delete ret.__v;
+[7m  [0m [91m               ~~~~~~~[0m
+
+    at createTSError (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1895:10
+    at Object.require.extensions.<computed> [as .ts] (D:\Abu Saiyed Joy\ProjectPulse-Api\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1465:32)
+    at Function._load (node:internal/modules/cjs/loader:1282:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
